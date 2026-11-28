@@ -1,4 +1,4 @@
-<p><img src="https://raw.githubusercontent.com/sushidev-team/renzu-ui/main/.github/assets/renzu.png" width="64" height="64" alt="Renzu" /></p>
+<p><img src="https://raw.githubusercontent.com/sushidev-team/renzu-ui/4a2fe2df5d08918eb6f59c70c6d8d29081e94f45/.github/assets/renzu.png" width="64" height="64" alt="Renzu gecko icon" /></p>
 
 # Renzu UI
 
