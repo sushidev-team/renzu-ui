@@ -16,7 +16,7 @@ concurrency:
 jobs:
   release:
     if: github.ref == 'refs/heads/main' && !inputs.publish_tag
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 10
     permissions:
       contents: write
@@ -33,7 +33,7 @@ jobs:
   npm:
     needs: release
     if: always() && github.ref == 'refs/heads/main' && (needs.release.outputs.created == 'true' || (github.event_name == 'workflow_dispatch' && inputs.publish_tag != ''))
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 15
     permissions:
       contents: read
